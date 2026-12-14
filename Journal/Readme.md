@@ -1,10 +1,10 @@
-##Full Stack Technology Journal
+## Full Stack Technology Journal
 
 This repository documents my learning journey and practical experiments in **Full Stack Technology**.
 
 It includes implementations, installation procedures, and hands-on exercises covering frontend, backend, and database technologies.
 
-##Technologies Covered
+## Technologies Covered
 
 - HTML, CSS, JavaScript
 - Node.js & Express.js
